@@ -1,0 +1,11 @@
+plant-pathology-2020-fgvc7/
+plant-pathology-2020-fgvc7.zip
+*.ipynb_checkpoints/
+
+# Ignore large python-generated model files at the root level
+/*.keras
+/*.h5
+/model_tanaman_v2_*.tflite
+
+# Ignore build directories
+/plant_disease_app/android/build/
